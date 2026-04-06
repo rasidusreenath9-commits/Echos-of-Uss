@@ -1,0 +1,8 @@
+{
+  "name": "Echos of Us",
+  "description": "A modern, real-time calling and chat application with Google authentication, multimedia sharing, and more.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
